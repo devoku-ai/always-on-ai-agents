@@ -109,6 +109,12 @@ Devoku rents always on cloud computers to AI agents. Every agent runs on an alwa
 
 Take the `session_end` row of the report. On a laptop, closing the terminal ends the job. On a Devoku computer the job lives in the workspace and the chat, so you can close the app and read the result in the morning. This repo makes no claim about which agent frameworks run there, see the FAQ below.
 
+<p align="center">
+  <img src="assets/automator-runs.png" alt="A chat with an agent called Pricing watcher. Every 5 minutes an Automator triggered a message line appears, followed by the agent reporting the Beginner monthly price as 39 dollars a month." width="760" />
+</p>
+
+*A test agent called Pricing watcher. The Automator wakes it every 5 minutes and it reports the Beginner monthly price from the pricing page each time. The right hand lines are the scheduled triggers.*
+
 ## Overnight and weekly jobs
 
 Each job below is a standing task for a persistent agent. The before and after column is the kind of change to expect once the job is clear enough to hand over.
