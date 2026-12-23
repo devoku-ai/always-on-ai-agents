@@ -193,6 +193,7 @@ Devoku plans start from $39 a month for one computer, or $29 a month when billed
 - [agentic-ai-infrastructure](https://github.com/devoku-ai/agentic-ai-infrastructure): pack agents onto computers and price the fleet.
 - [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check run by a browser agent.
 - [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
+- [ai-agent-communication](https://github.com/devoku-ai/ai-agent-communication): flag unanswered, late and looping messages between agents.
 
 ## Contributing
 
